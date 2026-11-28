@@ -1,0 +1,11 @@
+(format LCTRS)
+(theory Ints)
+(fun l0 (-> Int Int Int Int))
+(fun l1 (-> Int Int Int Int))
+(entrypoint l0)
+(rule (l0 A B C) (l1 A B C))
+(rule
+  (l1 A B C)
+  (l1 (+ A (* (* B B) C)) (- B (* 2 (* C C))) C)
+  :guard
+  (> (+ A (* B B)) 0))

@@ -1,0 +1,8 @@
+(format LCTRS)
+(theory Ints)
+(fun f0 (-> Int Int))
+(fun f8 (-> Int Int))
+(entrypoint f0)
+(rule (f0 A) (f8 A) :guard (exists ((B Int)) (>= 0 (+ B 1))))
+(rule (f0 A) (f8 A))
+(rule (f0 A) (f8 B))

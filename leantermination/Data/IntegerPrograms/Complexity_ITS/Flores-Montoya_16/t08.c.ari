@@ -1,0 +1,52 @@
+(format LCTRS)
+(theory Ints)
+(fun eval_start_0 (-> Int Int Int Int Int))
+(fun eval_start_1 (-> Int Int Int Int Int))
+(fun eval_start_2 (-> Int Int Int Int Int))
+(fun eval_start_3 (-> Int Int Int Int Int))
+(fun eval_start_bb0_in (-> Int Int Int Int Int))
+(fun eval_start_bb1_in (-> Int Int Int Int Int))
+(fun eval_start_bb2_in (-> Int Int Int Int Int))
+(fun eval_start_bb3_in (-> Int Int Int Int Int))
+(fun eval_start_bb4_in (-> Int Int Int Int Int))
+(fun eval_start_bb5_in (-> Int Int Int Int Int))
+(fun eval_start_start (-> Int Int Int Int Int))
+(fun eval_start_stop (-> Int Int Int Int Int))
+(entrypoint eval_start_start)
+(rule
+  (eval_start_start v__0 v__1 v_y v_z)
+  (eval_start_bb0_in v__0 v__1 v_y v_z))
+(rule (eval_start_bb0_in v__0 v__1 v_y v_z) (eval_start_0 v__0 v__1 v_y v_z))
+(rule (eval_start_0 v__0 v__1 v_y v_z) (eval_start_1 v__0 v__1 v_y v_z))
+(rule (eval_start_1 v__0 v__1 v_y v_z) (eval_start_2 v__0 v__1 v_y v_z))
+(rule (eval_start_2 v__0 v__1 v_y v_z) (eval_start_3 v__0 v__1 v_y v_z))
+(rule (eval_start_3 v__0 v__1 v_y v_z) (eval_start_bb1_in v_y v__1 v_y v_z))
+(rule
+  (eval_start_bb1_in v__0 v__1 v_y v_z)
+  (eval_start_bb2_in v__0 v__1 v_y v_z)
+  :guard
+  (> v_z v__0))
+(rule
+  (eval_start_bb1_in v__0 v__1 v_y v_z)
+  (eval_start_bb3_in v__0 v__0 v_y v_z)
+  :guard
+  (<= v_z v__0))
+(rule
+  (eval_start_bb2_in v__0 v__1 v_y v_z)
+  (eval_start_bb1_in (+ v__0 1) v__1 v_y v_z))
+(rule
+  (eval_start_bb3_in v__0 v__1 v_y v_z)
+  (eval_start_bb4_in v__0 v__1 v_y v_z)
+  :guard
+  (> v__1 2))
+(rule
+  (eval_start_bb3_in v__0 v__1 v_y v_z)
+  (eval_start_bb5_in v__0 v__1 v_y v_z)
+  :guard
+  (<= v__1 2))
+(rule
+  (eval_start_bb4_in v__0 v__1 v_y v_z)
+  (eval_start_bb3_in v__0 (- v__1 3) v_y v_z))
+(rule
+  (eval_start_bb5_in v__0 v__1 v_y v_z)
+  (eval_start_stop v__0 v__1 v_y v_z))

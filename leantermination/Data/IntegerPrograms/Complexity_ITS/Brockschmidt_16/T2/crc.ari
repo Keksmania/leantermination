@@ -1,0 +1,902 @@
+(format LCTRS)
+(theory Ints)
+(fun
+  f0
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f106
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f17
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f23
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f36
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f42
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f56
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f66
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f72
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f85
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(fun
+  f91
+  (->
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int
+    Int)
+  )
+(entrypoint f0)
+(rule
+  (f0 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f36 A 40 0 40 0 1 0 H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (>= 0 (+ A 1)))
+(rule
+  (f0 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f36 A 40 0 40 0 1 0 H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (>= A 1))
+(rule
+  (f0 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f17 1 40 0 40 0 1 0 0 I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (= A 0))
+(rule
+  (f17 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f23 A B C D E F G H G1 0 H1 0 M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (>= 255 H))
+(rule
+  (f23 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f23
+    A
+    B
+    C
+    D
+    E
+    F
+    G
+    H
+    I
+    J
+    G1
+    (+ L 1)
+    M
+    N
+    O
+    P
+    Q
+    R
+    S
+    T
+    U
+    V
+    W
+    X
+    Y
+    Z
+    A1
+    B1
+    C1
+    D1
+    E1
+    F1)
+  :guard
+  (>= 7 L))
+(rule
+  (f36 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f42 A B C D E F G1 1 I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (>= E 0))
+(rule
+  (f36 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f42 A B C D E F G 1 I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (and (>= 0 (+ E 1)) (>= F 0)))
+(rule
+  (f36 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f42 A B C D E F G1 1 I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (and (>= 0 (+ E 1)) (>= 0 (+ F 1))))
+(rule
+  (f42 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f42
+    A
+    B
+    C
+    D
+    E
+    F
+    G1
+    (+ H 1)
+    I
+    J
+    K
+    L
+    H1
+    N
+    O
+    P
+    Q
+    R
+    S
+    T
+    U
+    V
+    W
+    X
+    Y
+    Z
+    A1
+    B1
+    C1
+    D1
+    E1
+    F1)
+  :guard
+  (and (>= 0 (+ F 1)) (>= D H)))
+(rule
+  (f42 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f42
+    A
+    B
+    C
+    D
+    E
+    F
+    G1
+    (+ H 1)
+    I
+    J
+    K
+    L
+    H1
+    N
+    O
+    P
+    Q
+    R
+    S
+    T
+    U
+    V
+    W
+    X
+    Y
+    Z
+    A1
+    B1
+    C1
+    D1
+    E1
+    F1)
+  :guard
+  (and (>= F 0) (>= D H)))
+(rule
+  (f56 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f85
+    A
+    B
+    C
+    D
+    E
+    F
+    G
+    H
+    I
+    J
+    K
+    L
+    M
+    O
+    O
+    O
+    (+ B 2)
+    0
+    1
+    O
+    U
+    V
+    W
+    X
+    Y
+    Z
+    A1
+    B1
+    C1
+    D1
+    E1
+    F1)
+  :guard
+  (>= 0 (+ A 1)))
+(rule
+  (f56 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f85
+    A
+    B
+    C
+    D
+    E
+    F
+    G
+    H
+    I
+    J
+    K
+    L
+    M
+    O
+    O
+    O
+    (+ B 2)
+    0
+    1
+    O
+    U
+    V
+    W
+    X
+    Y
+    Z
+    A1
+    B1
+    C1
+    D1
+    E1
+    F1)
+  :guard
+  (>= A 1))
+(rule
+  (f56 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f66
+    1
+    B
+    C
+    D
+    E
+    F
+    G
+    H
+    I
+    J
+    K
+    L
+    M
+    O
+    O
+    O
+    (+ B 2)
+    0
+    1
+    O
+    0
+    V
+    W
+    X
+    Y
+    Z
+    A1
+    B1
+    C1
+    D1
+    E1
+    F1)
+  :guard
+  (= A 0))
+(rule
+  (f66 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f72 A B C D E F G H I J K L M N O P Q R S T U G1 0 H1 0 Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (>= 255 U))
+(rule
+  (f72 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f72
+    A
+    B
+    C
+    D
+    E
+    F
+    G
+    H
+    I
+    J
+    K
+    L
+    M
+    N
+    O
+    P
+    Q
+    R
+    S
+    T
+    U
+    V
+    W
+    G1
+    (+ Y 1)
+    Z
+    A1
+    B1
+    C1
+    D1
+    E1
+    F1)
+  :guard
+  (>= 7 Y))
+(rule
+  (f85 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f91 A B C D E F G H I J K L M N O P Q R S G1 1 V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (>= R 0))
+(rule
+  (f85 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f91 A B C D E F G H I J K L M N O P Q R S T 1 V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (and (>= 0 (+ R 1)) (>= S 0)))
+(rule
+  (f85 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f91 A B C D E F G H I J K L M N O P Q R S G1 1 V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (and (>= 0 (+ R 1)) (>= 0 (+ S 1))))
+(rule
+  (f91 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f91
+    A
+    B
+    C
+    D
+    E
+    F
+    G
+    H
+    I
+    J
+    K
+    L
+    M
+    N
+    O
+    P
+    Q
+    R
+    S
+    G1
+    (+ U 1)
+    V
+    W
+    X
+    Y
+    H1
+    A1
+    B1
+    C1
+    D1
+    E1
+    F1)
+  :guard
+  (and (>= 0 (+ S 1)) (>= Q U)))
+(rule
+  (f91 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f91
+    A
+    B
+    C
+    D
+    E
+    F
+    G
+    H
+    I
+    J
+    K
+    L
+    M
+    N
+    O
+    P
+    Q
+    R
+    S
+    G1
+    (+ U 1)
+    V
+    W
+    X
+    Y
+    H1
+    A1
+    B1
+    C1
+    D1
+    E1
+    F1)
+  :guard
+  (and (>= S 0) (>= Q U)))
+(rule
+  (f91 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f106 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z T T T D1 E1 F1)
+  :guard
+  (and (>= S 0) (>= U (+ 1 Q))))
+(rule
+  (f91 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f106 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z G1 G1 G1 D1 E1 F1)
+  :guard
+  (and (>= 0 (+ S 1)) (>= U (+ 1 Q))))
+(rule
+  (f72 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f66
+    A
+    B
+    C
+    D
+    E
+    F
+    G
+    H
+    I
+    J
+    K
+    L
+    M
+    N
+    O
+    P
+    Q
+    R
+    S
+    T
+    (+ U 1)
+    V
+    W
+    X
+    Y
+    Z
+    A1
+    B1
+    C1
+    X
+    E1
+    F1)
+  :guard
+  (>= Y 8))
+(rule
+  (f66 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f85 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (>= U 256))
+(rule
+  (f42 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f56 A B C D E F G H I J K L M N G P Q R S T U V W X Y Z A1 B1 C1 D1 G F1)
+  :guard
+  (and (>= F 0) (>= H (+ 1 D))))
+(rule
+  (f42 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f56 A B C D E F G H I J K L M N G1 P Q R S T U V W X Y Z A1 B1 C1 D1 G1 F1)
+  :guard
+  (and (>= 0 (+ F 1)) (>= H (+ 1 D))))
+(rule
+  (f23 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f17
+    A
+    B
+    C
+    D
+    E
+    F
+    G
+    (+ H 1)
+    I
+    J
+    K
+    L
+    M
+    N
+    O
+    P
+    Q
+    R
+    S
+    T
+    U
+    V
+    W
+    X
+    Y
+    Z
+    A1
+    B1
+    C1
+    D1
+    E1
+    K)
+  :guard
+  (>= L 8))
+(rule
+  (f17 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  (f36 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z A1 B1 C1 D1 E1 F1)
+  :guard
+  (>= H 256))

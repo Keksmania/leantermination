@@ -20,5 +20,8 @@
 .vscode/
 .idea/
 
+#temp files
+*.identifier
+
 # Unrealted Folders
 Learning/

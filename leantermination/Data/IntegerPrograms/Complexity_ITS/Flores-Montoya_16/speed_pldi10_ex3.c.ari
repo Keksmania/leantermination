@@ -1,0 +1,69 @@
+(format LCTRS)
+(theory Ints)
+(fun eval_start_0 (-> Int Int Int Int Int Int))
+(fun eval_start_1 (-> Int Int Int Int Int Int))
+(fun eval_start_2 (-> Int Int Int Int Int Int))
+(fun eval_start_5 (-> Int Int Int Int Int Int))
+(fun eval_start_6 (-> Int Int Int Int Int Int))
+(fun eval_start_bb0_in (-> Int Int Int Int Int Int))
+(fun eval_start_bb1_in (-> Int Int Int Int Int Int))
+(fun eval_start_bb2_in (-> Int Int Int Int Int Int))
+(fun eval_start_bb3_in (-> Int Int Int Int Int Int))
+(fun eval_start_bb4_in (-> Int Int Int Int Int Int))
+(fun eval_start_start (-> Int Int Int Int Int Int))
+(fun eval_start_stop (-> Int Int Int Int Int Int))
+(entrypoint eval_start_start)
+(rule
+  (eval_start_start v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_bb0_in v__0 v__0_sink v_1 v_3 v_n))
+(rule
+  (eval_start_bb0_in v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_0 v__0 v__0_sink v_1 v_3 v_n))
+(rule
+  (eval_start_0 v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_1 v__0 v__0_sink v_1 v_3 v_n))
+(rule
+  (eval_start_1 v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_2 v__0 v__0_sink v_1 v_3 v_n))
+(rule
+  (eval_start_2 v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_bb1_in v_n v__0_sink v_1 v_3 v_n))
+(rule
+  (eval_start_bb1_in v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_bb2_in v__0 v__0 v_1 v_3 v_n)
+  :guard
+  (> v__0 0))
+(rule
+  (eval_start_bb1_in v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_bb4_in v__0 v__0_sink v_1 v_3 v_n)
+  :guard
+  (<= v__0 0))
+(rule
+  (eval_start_bb2_in v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_bb3_in v__0 v__0_sink (- v__0_sink 1) v_3 v_n)
+  :guard
+  (> (- v__0_sink 1) 0))
+(rule
+  (eval_start_bb2_in v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_bb1_in (- v__0_sink 1) v__0_sink v_1 v_3 v_n)
+  :guard
+  (<= (- v__0_sink 1) 0))
+(rule
+  (eval_start_bb3_in v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_5 v__0 v__0_sink v_1 v_3 v_n))
+(rule
+  (eval_start_5 v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_6 v__0 v__0_sink v_1 nondef_0 v_n))
+(rule
+  (eval_start_6 v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_bb1_in v_1 v__0_sink v_1 v_3 v_n)
+  :guard
+  (> v_3 0))
+(rule
+  (eval_start_6 v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_bb2_in v__0 v_1 v_1 v_3 v_n)
+  :guard
+  (<= v_3 0))
+(rule
+  (eval_start_bb4_in v__0 v__0_sink v_1 v_3 v_n)
+  (eval_start_stop v__0 v__0_sink v_1 v_3 v_n))

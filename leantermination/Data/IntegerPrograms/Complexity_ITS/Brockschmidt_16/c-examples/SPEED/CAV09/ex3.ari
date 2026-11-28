@@ -1,0 +1,44 @@
+(format LCTRS)
+(theory Ints)
+(fun evalfbb1in (-> Int Int Int Int))
+(fun evalfbb2in (-> Int Int Int Int))
+(fun evalfbb3in (-> Int Int Int Int))
+(fun evalfbb4in (-> Int Int Int Int))
+(fun evalfbb5in (-> Int Int Int Int))
+(fun evalfbb6in (-> Int Int Int Int))
+(fun evalfentryin (-> Int Int Int Int))
+(fun evalfreturnin (-> Int Int Int Int))
+(fun evalfstart (-> Int Int Int Int))
+(fun evalfstop (-> Int Int Int Int))
+(entrypoint evalfstart)
+(rule (evalfstart A B C) (evalfentryin A B C))
+(rule (evalfentryin A B C) (evalfbb5in 0 B C))
+(rule (evalfbb5in A B C) (evalfreturnin A B C) :guard (>= A B))
+(rule (evalfbb5in A B C) (evalfbb6in A B C) :guard (>= B (+ A 1)))
+(rule
+  (evalfbb6in A B C)
+  (evalfbb2in A B A)
+  :guard
+  (exists ((D Int)) (>= 0 (+ D 1))))
+(rule
+  (evalfbb6in A B C)
+  (evalfbb2in A B A)
+  :guard
+  (exists ((D Int)) (>= D 1)))
+(rule (evalfbb6in A B C) (evalfreturnin A B C))
+(rule (evalfbb2in A B C) (evalfbb4in A B C) :guard (>= C B))
+(rule (evalfbb2in A B C) (evalfbb3in A B C) :guard (>= B (+ C 1)))
+(rule
+  (evalfbb3in A B C)
+  (evalfbb1in A B C)
+  :guard
+  (exists ((D Int)) (>= 0 (+ D 1))))
+(rule
+  (evalfbb3in A B C)
+  (evalfbb1in A B C)
+  :guard
+  (exists ((D Int)) (>= D 1)))
+(rule (evalfbb3in A B C) (evalfbb4in A B C))
+(rule (evalfbb1in A B C) (evalfbb2in A B (+ C 1)))
+(rule (evalfbb4in A B C) (evalfbb5in (+ C 1) B C))
+(rule (evalfreturnin A B C) (evalfstop A B C))

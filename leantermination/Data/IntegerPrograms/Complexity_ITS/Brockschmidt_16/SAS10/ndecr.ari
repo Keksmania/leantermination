@@ -1,0 +1,28 @@
+(format LCTRS)
+(theory Ints)
+(fun lbl32 (-> Int Int Int Int Int))
+(fun start (-> Int Int Int Int Int))
+(fun start0 (-> Int Int Int Int Int))
+(fun stop (-> Int Int Int Int Int))
+(entrypoint start0)
+(rule
+  (start A B C D)
+  (stop A B C D)
+  :guard
+  (and (and (>= 1 A) (= B C)) (= D A)))
+(rule
+  (start A B C D)
+  (lbl32 A B C (- D 1))
+  :guard
+  (and (and (>= A 2) (= B C)) (= D A)))
+(rule
+  (lbl32 A B C D)
+  (stop A B C D)
+  :guard
+  (and (and (>= A 2) (= D 1)) (= B C)))
+(rule
+  (lbl32 A B C D)
+  (lbl32 A B C (- D 1))
+  :guard
+  (and (and (and (>= D 2) (>= D 1)) (>= A (+ D 1))) (= B C)))
+(rule (start0 A B C D) (start A C C A))
