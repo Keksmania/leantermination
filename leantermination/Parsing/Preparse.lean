@@ -27,6 +27,12 @@ deriving Repr
 
 -- helper functions
 
+def stripComments (s : String) : String :=
+  let cleaned := (s.splitOn "\n").map fun line =>
+    match line.splitOn ";" with
+    | [] => ""
+    | code :: _ => code
+  String.intercalate "\n" cleaned
 
 def topLevelParens (s : String) : List String :=
   let chars := s.toList
@@ -88,8 +94,8 @@ def isLocation (s : String) : Bool :=
     -- read name: take chars until '('
     let name := afterFun.takeWhile (· != '(')
     let afterName := afterFun.drop name.positions.length
-    -- name must be non-empty and alphanumeric
-    if name.isEmpty || !name.all (fun c => c.isAlphanum || c == '_') then false
+    -- name must be non-empty (allow non-alphanumeric characters except ')')
+    if name.isEmpty || !name.all (· != ')') then false
     -- rest must start with "(->Int"
     else if !(afterName.startsWith "(->int") then false
     else
@@ -200,7 +206,7 @@ def is_rule (s : String) : Option ParsedRule :=
 
 
 def preParseITS (s : String) : Option ParsedITS := do
-    let parts := topLevelParens s
+    let parts := topLevelParens (stripComments s)
     -- prase Header 1
     let _header1 :: rest1 ← pure parts | none
     let _ ← parseHeader1 _header1

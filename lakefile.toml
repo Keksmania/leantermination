@@ -31,3 +31,7 @@ name = "leantermination"
 [[lean_exe]]
 name = "check"
 root = "leantermination.Toolchain.CheckAcyclic"
+
+[[lean_exe]]
+name = "testscc"
+root = "leantermination.Benchmarking.testSCC"
