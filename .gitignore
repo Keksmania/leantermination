@@ -23,5 +23,8 @@
 #temp files
 *.identifier
 
+#benchmarking
+*.csv
+
 # Unrealted Folders
 Learning/
